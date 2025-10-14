@@ -4,11 +4,21 @@ const backgroundPicker = document.getElementById('background-picker');
 
 
 
+function toggleTheme() {
 
-toggleThemeBtn.addEventListener('click', function () {
     document.body.classList.toggle('dark');
-    //alert("me diste click");
+    if (document.body.classList.contains('dark')) {
+        toggleThemeBtn.textContent = "Activar Light Mode";
+
+    } else {
+        toggleThemeBtn.textContent = "Activar Dark Mode";
+    }
+}
+toggleThemeBtn.addEventListener('click', function () {
+    toggleTheme();
+
 });
+
 
 colorPicker.addEventListener('change', function () {
     document.body.style.color = colorPicker.value;
